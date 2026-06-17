@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "colorfulbricks:pink_brick"
+    },
+    {
+      "item": "colorfulbricks:purple_brick"
+    }
+  ],
+  "result": {
+    "id": "colorfulbricks:magenta_brick"
+  }
+}

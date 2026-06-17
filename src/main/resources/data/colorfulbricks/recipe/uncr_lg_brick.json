@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "colorfulbricks:lightgray_bricks"
+    }
+  ],
+  "result": {
+    "id": "colorfulbricks:lightgray_brick",
+    "count": 4
+  }
+}

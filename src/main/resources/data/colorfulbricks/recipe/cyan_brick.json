@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:cyan_dye"
+    },
+    [
+      {
+        "item": "colorfulbricks:white_brick"
+      },
+      {
+        "item": "colorfulbricks:lightgray_brick"
+      },
+      {
+        "item": "colorfulbricks:gray_brick"
+      },
+      {
+        "item": "colorfulbricks:black_brick"
+      },
+      {
+        "item": "minecraft:brick"
+      },
+      {
+        "item": "colorfulbricks:red_brick"
+      },
+      {
+        "item": "colorfulbricks:orange_brick"
+      },
+      {
+        "item": "colorfulbricks:yellow_brick"
+      },
+      {
+        "item": "colorfulbricks:lime_brick"
+      },
+      {
+        "item": "colorfulbricks:green_brick"
+      },
+      {
+        "item": "colorfulbricks:cyan_brick"
+      },
+      {
+        "item": "colorfulbricks:lightblue_brick"
+      },
+      {
+        "item": "colorfulbricks:blue_brick"
+      },
+      {
+        "item": "colorfulbricks:purple_brick"
+      },
+      {
+        "item": "colorfulbricks:magenta_brick"
+      },
+      {
+        "item": "colorfulbricks:pink_brick"
+      }
+    ]
+  ],
+  "result": {
+    "id": "colorfulbricks:cyan_brick"
+  }
+}

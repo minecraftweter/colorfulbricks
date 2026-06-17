@@ -1,0 +1,48 @@
+{
+  "item.minecraft.brick": "Brown Brick",
+  "item.colorfulbricks.red_brick": "Red Brick",
+  "item.colorfulbricks.orange_brick": "Orange Brick",
+  "item.colorfulbricks.yellow_brick": "Yellow Brick",
+  "item.colorfulbricks.lime_brick": "Lime Brick",
+  "item.colorfulbricks.green_brick": "Green Brick",
+  "item.colorfulbricks.cyan_brick": "Cyan Brick",
+  "item.colorfulbricks.lightblue_brick": "Lightblue Brick",
+  "item.colorfulbricks.blue_brick": "Blue Brick",
+  "item.colorfulbricks.purple_brick": "Purple Brick",
+  "item.colorfulbricks.magenta_brick": "Magenta Brick",
+  "item.colorfulbricks.pink_brick": "Pink Brick",
+  "item.colorfulbricks.white_brick": "White Brick",
+  "item.colorfulbricks.lightgray_brick": "Lightgray Brick",
+  "item.colorfulbricks.gray_brick": "Gray Brick",
+  "item.colorfulbricks.black_brick": "Black Brick",
+
+  "block.minecraft.bricks": "Brown Bricks",
+  "block.colorfulbricks.red_bricks": "Red Bricks",
+  "block.colorfulbricks.orange_bricks": "Orange Bricks",
+  "block.colorfulbricks.yellow_bricks": "Yellow Bricks",
+  "block.colorfulbricks.lime_bricks": "Lime Bricks",
+  "block.colorfulbricks.green_bricks": "Green Bricks",
+  "block.colorfulbricks.cyan_bricks": "Cyan Bricks",
+  "block.colorfulbricks.lightblue_bricks": "Lightblue Bricks",
+  "block.colorfulbricks.blue_bricks": "Blue Bricks",
+  "block.colorfulbricks.purple_bricks": "Purple Bricks",
+  "block.colorfulbricks.magenta_bricks": "Magenta Bricks",
+  "block.colorfulbricks.pink_bricks": "Pink Bricks",
+  "block.colorfulbricks.white_bricks": "White Bricks",
+  "block.colorfulbricks.lightgray_bricks": "Lightgray Bricks",
+  "block.colorfulbricks.gray_bricks": "Gray Bricks",
+  "block.colorfulbricks.black_bricks": "Black Bricks",
+
+  "itemGroup.colorfulbricks.colorful_bricks": "Colorful Bricks Mod",
+
+  "item.colorfulbricks.red_dyer": "Red Dyer",
+  "item.colorfulbricks.orange_dyer": "Orange Dyer",
+  "item.colorfulbricks.yellow_dyer": "Yellow Dyer",
+
+  "block.colorfulbricks.red_dye_block": "Red Dye Block",
+
+  "item.colorfulbricks.edible_brick": "Edible Brick",
+
+  "item.colorfulbricks.fuel": "My Cool Fuel"
+
+}

@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "colorfulbricks:red_bricks",
+    "colorfulbricks:orange_bricks",
+    "colorfulbricks:yellow_bricks",
+    "colorfulbricks:lime_bricks",
+    "colorfulbricks:green_bricks",
+    "colorfulbricks:cyan_bricks",
+    "colorfulbricks:lightblue_bricks",
+    "colorfulbricks:blue_bricks",
+    "colorfulbricks:purple_bricks",
+    "colorfulbricks:magenta_bricks",
+    "colorfulbricks:pink_bricks",
+    "colorfulbricks:black_bricks",
+    "colorfulbricks:lightgray_bricks",
+    "colorfulbricks:gray_bricks",
+    "colorfulbricks:white_bricks"
+  ]
+}

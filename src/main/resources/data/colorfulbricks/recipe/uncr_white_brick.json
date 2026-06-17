@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "colorfulbricks:white_bricks"
+    }
+  ],
+  "result": {
+    "id": "colorfulbricks:white_brick",
+    "count": 4
+  }
+}

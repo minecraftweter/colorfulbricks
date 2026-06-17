@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "colorfulbricks:orange_bricks"
+    }
+  ],
+  "result": {
+    "id": "colorfulbricks:orange_brick",
+    "count": 4
+  }
+}

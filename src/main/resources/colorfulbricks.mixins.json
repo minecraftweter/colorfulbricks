@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "net.minecraftweter.colofulbricks.mixin",
+	"package": "net.minecraftweter.colorfulbricks.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ExampleMixin"
